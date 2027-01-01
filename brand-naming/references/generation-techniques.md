@@ -137,6 +137,9 @@ distinctiveness. The list is about defaults, not banned letters.
 ## 6. Generation hygiene
 
 - **Generate before judging.** Editing while generating narrows the range. Raw volume comes first.
+- **Write the list down.** Keep every candidate in a working file, one per line, with its route.
+  A list held in your head stops at the first handful of ideas, and a file can go straight into
+  the profiler (`--file names.txt --table`).
 - **Say every candidate aloud.** Silently, or with text-to-speech if available. Names are heard far
   more than they are seen.
 - **Search for collisions early.** For candidates that feel strong, do a quick mental and, when

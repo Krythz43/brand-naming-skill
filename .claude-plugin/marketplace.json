@@ -1,0 +1,26 @@
+{
+  "name": "brand-naming-skill",
+  "owner": {
+    "name": "Krythz43"
+  },
+  "metadata": {
+    "description": "Brand Naming Skill for Claude: name a brand, product, startup or app with a research-backed process and honest checks.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-naming",
+      "description": "Names brands, products, startups, apps, tiers and flavours. Writes a long list, profiles how each name sounds, screens for spelling, language, trademark and domain problems, and returns a short list with the reason, the risk and what was checked for each name.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Krythz43"
+      },
+      "homepage": "https://github.com/Krythz43/brand-naming-skill",
+      "category": "marketing",
+      "tags": ["naming", "branding", "marketing", "brand-name", "trademark"],
+      "source": "./",
+      "strict": false,
+      "skills": ["./brand-naming"]
+    }
+  ]
+}

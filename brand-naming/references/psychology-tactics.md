@@ -64,9 +64,13 @@ phrase claims honestly:
 **1.5 Gender in sound.** *Moderate, but small.*
 - **The pattern:** Names sound more feminine with more syllables, stress on a later syllable, an
   ending vowel and front vowels.
-- **The evidence:** Wu, Klink and Guo (2013) linked feminine-sounding names to hedonic (pleasure)
-  products and masculine-sounding names to utilitarian (practical) ones. Pogacar et al. (2015)
-  found that top brands' phonetically feminine features correlated with performance.
+- **The evidence:**
+  - Wu, Klink and Guo (2013): front-vowel names built a feminine brand personality and back-vowel
+    names a masculine one.
+  - Pogacar et al. (2021, "Is Nestlé a Lady?"): linguistically feminine names read as warmer and
+    were liked and chosen more. They were also more likely to appear, and to rank higher, in
+    Interbrand's top-brand lists. The advantage shrank for utilitarian (practical) products and
+    when the typical user is male.
 - **Apply:** Use it to tune the feel, not as a strategy. Avoid gender-stereotyped positioning
   unless it's intended.
 
@@ -90,16 +94,23 @@ branding studies.)
 
 ## 2. Processing fluency
 
-**2.1 Easy to say means safe, true and good.** *Strong.*
+**2.1 Easy to say means familiar, liked and believed.** *Strong* for liking and truth;
+*contested* for risk.
 - **The evidence:**
+  - Easy processing raising liking and perceived truth is one of the better-replicated findings
+    in this library (reviewed by Alter and Oppenheimer 2009).
   - Alter and Oppenheimer (2006): newly listed stocks with easy-to-say names or tickers did
     better in their first days of trading.
   - Song and Schwarz (2009): food additives with hard-to-say names were judged more hazardous.
-- **Apply:** Food, health, finance, kids and anything trust-based needs very easy names.
+    **Caveat:** Bahník and Vranka (2017) reproduced this with the original made-up names but not
+    with new ones. Don't tell anyone that a hard name makes a product seem *dangerous*.
+- **Apply:** Food, health, finance, kids and anything trust-based still needs very easy names.
+  The case rests on liking, memory and word of mouth, not on a proven effect on perceived risk.
 
 **2.2 Strategic difficulty.** *Moderate.*
 - **The evidence:**
-  - Song and Schwarz (2009): roller coasters with hard-to-say names seemed more thrilling.
+  - Song and Schwarz (2009): roller coasters with hard-to-say names seemed more thrilling. The
+    caveat in 2.1 applies to this study too.
   - Pocheptsova, Labroo and Dhar (2010): products that were harder to process seemed more special
     and exclusive. This helped special-occasion and luxury products and hurt everyday ones.
 - **Apply:** Luxury, adventure or exotic positioning can carry a slightly unusual name. Everyday
@@ -220,10 +231,17 @@ This applies most to product, menu, size and colour names, and it has the larges
 on sales.
 
 **5.1 Indulgent labels.** *Strong.*
-- **The evidence:** Turnwald et al. (2017, Stanford) found that taste-focused labels for
-  vegetables raised choice by about 25% compared with health-focused labels. People intuitively
-  believe that unhealthy means tasty (Raghunathan et al. 2006).
-- **Apply:** Name food for taste and experience, not for restriction.
+- **The evidence:**
+  - Turnwald, Boles and Crum (2017, Stanford): in one university cafeteria, indulgent labels
+    ("dynamite chili and tangy lime-seasoned beets") got 25% more diners to take the vegetable
+    than a basic label ("beets"), 35% more than a healthy-positive label and 41% more than a
+    healthy-restrictive one.
+  - Turnwald et al. (2019): a preregistered follow-up across five universities found that
+    taste-focused labels raised selection by 29% over health-focused labels and 14% over basic
+    ones. It worked only where the dish was actually tasty.
+  - People intuitively believe that unhealthy means tasty (Raghunathan et al. 2006).
+- **Apply:** Name food for taste and experience, not for restriction, and only promise what the
+  product delivers.
 
 **5.2 Category labels change perception.** *Moderate.*
 - **The evidence:** Irmak et al. (2011) gave dieters the same dish labeled "salad" or "pasta".

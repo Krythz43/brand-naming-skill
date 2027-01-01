@@ -43,8 +43,11 @@ examples of domains that read badly when run together:
 - Read the name in lowercase with no spaces, and with any likely TLD (.com, .co, the country code).
 - Read it backwards for short names. Customers and comedians will.
 - Look at the initials. Will the brand ever be abbreviated?
-- Treat the profiler's hidden-word flags as prompts for a human check. Many are harmless, for
-  example "ass" inside "class".
+- Use the profiler's hidden-word flags as a first pass. Look at every "CHECK" hit: these are
+  words that appear only when the name is run together, whole words, or long words inside
+  another. "Low priority" hits are short words inside an ordinary word and are usually harmless.
+- The profiler's list is English plus a few famous traps in other languages. It doesn't replace
+  the language checks in section 3.
 
 ## 3. Cross-cultural and multilingual checks
 
@@ -87,7 +90,13 @@ how.
   - Class 32: non-alcoholic drinks
   - Class 33: alcohol
   - Class 25: clothing
-  - Class 9: software and apps
+  - Class 14: jewellery and watches
+  - Class 18: bags and leather goods
+  - Class 28: toys, games and sports equipment
+  - Class 9: downloadable software and apps, and electronics
+  - Class 42: software as a service (SaaS) and other technology services. Most apps need
+    Class 9 and Class 42.
+  - Class 36: financial services, payments and insurance
   - Class 35: retail
   - Class 41: education and entertainment
   - Class 43: restaurants
@@ -114,11 +123,14 @@ search before launch."
 - **Domain.** An exact .com is ideal but not required.
   - Acceptable patterns: get / try / use / join + name, name + the category word, name + hq or co,
     the right country TLD, or a relevant new TLD.
-  - Check whether the exact domain is parked or for sale and roughly what it costs.
+  - When the exact .com or country domain is registered, open it. A parked or for-sale page is a
+    cost. A live business in the same category is a conflict: report it with the trademark
+    findings, because it matters far more than the domain does.
   - **Don't present a domain as available unless you checked it.**
 - **Social handles.** Check the platforms that matter for the category, and whether the handle
   pattern can be consistent across all of them.
-- **App stores.** Look for collisions if an app is likely.
+- **App stores.** Look for collisions if an app is likely. Search the store for each launch
+  country, because a small local app may not show up in another country's listings.
 - **Search crowding.**
   - A common dictionary word means competing with that word forever. Search the name and look at
     what owns the results.
