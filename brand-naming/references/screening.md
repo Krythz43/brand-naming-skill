@@ -60,7 +60,8 @@ examples of domains that read badly when run together:
     Japanese doesn't distinguish l and r.
   - Some consonant clusters are hard for speakers of certain languages.
   - A name that changes when spoken may lose its sound symbolism.
-- **Transliteration.**
+- **Transliteration.** Design the written form in each script as part of the name
+  (`psychology-tactics.md` §4.7).
   - For Chinese, plan a name that is both phonetic and meaningful. Coca-Cola's 可口可乐 (kěkǒu
     kělè) means roughly "tasty and joyful".
   - Check Japanese katakana, Cyrillic, Arabic, Devanagari and other scripts as relevant.

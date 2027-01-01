@@ -16,3 +16,8 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: brand-naming.zip matches the folder
         run: python3 tools/build_zip.py --check
+      - name: npm installer copies the skill
+        run: |
+          node bin/install.js --dir "$RUNNER_TEMP/skills"
+          test -f "$RUNNER_TEMP/skills/brand-naming/SKILL.md"
+          test ! -e "$RUNNER_TEMP/skills/brand-naming/evals"

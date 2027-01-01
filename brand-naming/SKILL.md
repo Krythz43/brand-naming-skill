@@ -4,7 +4,7 @@ description: Brand Naming Skill. A research-backed process for naming, renaming 
 license: MIT
 metadata:
   author: Krythz43
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Brand Naming Skill
@@ -117,7 +117,7 @@ Use `assets/naming-brief.md`. The essentials are:
 - what is being named
 - the category
 - the audience
-- the markets and languages
+- the markets, languages and scripts
 - the positioning, or the one thing the brand should own
 - 3 to 5 personality attributes
 - what competitors are called
@@ -136,7 +136,8 @@ Turn the brief into a strategy *before* generating anything. Without a strategy,
 towards whatever sounds nice to the model. The strategy has five parts:
 
 1. **Target attributes.** List 3 to 5 attributes, ranked. Map each one to sound with the table
-   below.
+   below. Say whether the name has to read as warm (it means well) or as able (it can deliver).
+   People judge a brand on those two first, and a name rarely carries both.
 2. **Position on the naming spectrum.** Choose descriptive, suggestive, arbitrary or coined.
    - Suggestive: helps a small budget, but makes a later pivot harder.
    - Coined: gives the strongest trademark, but needs the most money to build meaning.
@@ -144,7 +145,9 @@ towards whatever sounds nice to the model. The strategy has five parts:
    Explain the trade-off you chose.
 3. **Fit or break with category conventions.** Fitting in signals legitimacy. Breaking the
    convention signals a challenger and is easier to remember, because the odd one out gets noticed
-   (the Von Restorff effect). Name the convention you're responding to.
+   (the Von Restorff effect). Treat it as a dial, not a switch: a name one step away from the
+   convention tends to be liked more than one that fits exactly or one that breaks from it
+   completely. Name the convention and say how far you're stepping from it.
 4. **Processing fluency target.** Everyday, trust-based or health categories need very easy names.
    Luxury, adventure or "special occasion" categories can afford a little difficulty, which signals
    exclusivity and novelty.
