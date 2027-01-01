@@ -19,7 +19,8 @@ and upload it to Claude. Or [install it in Claude Code](#install).
 </picture>
 </p>
 
-Most people agree which is which. The skill uses that: it scores how every name sounds.
+Most people agree which is which. Sound is one of 55 tactics the skill draws on, each rated for
+its evidence.
 
 ## How it works
 
@@ -76,7 +77,7 @@ the same, and it used about twice the tokens. [Full results](docs/evals.md).
 | File (in `brand-naming/`) | Purpose |
 |---|---|
 | `SKILL.md` | The naming process: brief, strategy, candidates, screening, scoring, shortlist, test plan |
-| `references/psychology-tactics.md` | 52 consumer-psychology tactics, each rated for how strong the evidence is |
+| `references/psychology-tactics.md` | 55 consumer-psychology tactics, each rated for how strong the evidence is |
 | `references/generation-techniques.md` | 22 ways to build a name, a bank of word roots, an anti-cliché list |
 | `references/screening.md` | Checks that rule a name out: language, culture, trademark, digital |
 | `references/validation-testing.md` | How to test names with real people (hint: don't ask which they like) |

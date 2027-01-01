@@ -1,0 +1,42 @@
+{
+  "name": "brand-naming-skill",
+  "version": "1.2.0",
+  "description": "Brand Naming Skill for Claude. Names brands, products, startups and apps, and gives the reason, the risk and what was checked for each name.",
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "claude-skills",
+    "claude-code",
+    "agent-skills",
+    "skill",
+    "brand-naming",
+    "naming",
+    "brand-name-generator",
+    "business-name-generator",
+    "branding",
+    "marketing"
+  ],
+  "license": "MIT",
+  "author": "Krythz43",
+  "homepage": "https://github.com/Krythz43/brand-naming-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Krythz43/brand-naming-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Krythz43/brand-naming-skill/issues"
+  },
+  "bin": {
+    "brand-naming-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "brand-naming/SKILL.md",
+    "brand-naming/references/",
+    "brand-naming/assets/",
+    "brand-naming/scripts/*.py"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

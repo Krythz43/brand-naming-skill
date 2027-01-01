@@ -225,6 +225,20 @@ branding.
   egotism", has been challenged on method (Simonsohn).
 - **Apply:** Mention it at most. Never build on it.
 
+**4.7 Writing systems.** *Moderate* for Chinese and English; untested for most other scripts.
+- **The evidence:**
+  - Schmitt, Pan and Tavassoli (1994): memory for a brand name works differently in Chinese and
+    in English, because one script is built on meaning and shape and the other on sound.
+  - Tavassoli and Han (2002): visual brand cues tie more easily in memory to Chinese names, and
+    sound cues to English names.
+  - Zhang and Schmitt (2001): a name can be carried into Chinese by sound, by meaning, or by
+    both. Which works best depends on which name the pack emphasises and on what the category
+    already does.
+- **Apply:** When a name will be written in more than one script, design the written form in
+  each script as part of the name. Don't treat it as a translation job for later. For
+  sound-based scripts such as Devanagari or Arabic there is little direct research, so treat
+  this as a prompt to check how the name looks and reads, not as a finding.
+
 ## 5. Framing and labelling
 
 This applies most to product, menu, size and colour names, and it has the largest measured effects
@@ -301,6 +315,16 @@ evidence, not experiments):
 - **The pattern:** A name you can draw becomes a logo, a mascot and a set of visual assets, as with
   Twitter's bird and Red Bull's bulls.
 
+**6.5 Moderate incongruity.** *Moderate.*
+- **The evidence:** Meyers-Levy and Tybout (1989) found that a product a little out of step with
+  its category was rated higher than one that fitted exactly or one that broke from it
+  completely. Working out a small mismatch is satisfying; a large one is only confusing.
+- **The limits:** The effect faded for people who know the category very well (Peracchio and
+  Tybout 1996), and it needs a mismatch the buyer can make sense of (Nam and Tybout 2007).
+- **Apply:** Treat "fit or break the convention" as a dial. Step one pace away from the
+  category's naming habit: far enough to be noticed, near enough to be placed. Go further only
+  when the budget can explain the name.
+
 ## 7. Brand-strategy levers
 
 **7.1 Archetype and personality fit.** *Moderate* as a framework.
@@ -323,6 +347,16 @@ evidence, not experiments):
 **7.4 Name plus descriptor system.** *Strong* as practice.
 - **The pattern:** A coined or arbitrary name paired with a plain descriptor ("Oatly, the oat
   drink company") gets distinctiveness and clarity at once. The descriptor can be dropped later.
+
+**7.5 Warmth and competence.** *Moderate* as a framework.
+- **The evidence:** Kervyn, Fiske and Malone (2012) showed that people size up a brand the way
+  they size up a person, on two questions: does it mean well (warmth) and can it deliver
+  (competence)? Each answer drives different feelings and behaviour. Later work by the same
+  group found that warmth usually weighs more.
+- **Apply:** Decide which of the two the name has to carry, and let the descriptor, design and
+  product carry the other. Warm names lean on round sounds, people, homes and everyday words.
+  Competent names lean on crisp sounds, precision, craft and Latin or Greek roots. A bank that
+  sounds only warm or a nursery that sounds only capable has left half the job undone.
 
 ## 8. Social and identity levers
 

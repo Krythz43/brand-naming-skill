@@ -15,7 +15,7 @@ Fill in what you know. Leave blanks; stated assumptions will fill the gaps.
 
 ## 3. Audience and markets
 - Primary customer (who, age, mindset):
-- Launch countries and languages:
+- Launch countries, languages and scripts:
 - Likely expansion countries and languages in the next 5 years:
 
 ## 4. Positioning

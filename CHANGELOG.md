@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 (1 January 2027)
+
+- **Three more tactics**, with sources checked: moderate incongruity (a name one step from the
+  category's habit beats one that fits exactly or breaks completely), warmth and competence (the
+  two things people judge a brand on first), and writing systems (design the written form in
+  each script as part of the name). The strategy step now uses all three.
+- **README redesigned:** three illustrations, a badge row, and about a third of the words. The
+  eval write-up moved to `docs/evals.md`.
+- **npm package:** `npx brand-naming-skill` copies the skill into Claude Code.
+
 ## 1.1.0 (1 January 2027)
 
 - **Sound profiler rewritten.** Syllables come out as a range when the spelling could be read
