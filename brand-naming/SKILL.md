@@ -1,6 +1,10 @@
 ---
 name: brand-naming
 description: Brand Naming Skill. A research-backed process for naming, renaming or judging a consumer brand, product, product line, sub-brand, flavour, tier or feature. It turns a brief into a name strategy, generates candidates across many construction routes, uses sound symbolism (bouba/kiki, vowel size, the in-out effect), processing fluency and other consumer psychology, screens for linguistic, cultural, legal and digital problems, scores a shortlist and plans consumer validation. Use it whenever someone wants a name for a brand, company, startup, product, app, store, restaurant, cafe, menu item, collection, flavour, pricing tier or community. Also use it when they ask whether a name is good, compare name options, want a rebrand or a name change, or ask about the psychology of names, even if they never say "naming".
+license: MIT
+metadata:
+  author: Krythz43
+  version: "1.1.0"
 ---
 
 # Brand Naming Skill
@@ -27,8 +31,9 @@ idea.
 | `references/screening.md` | Knocking out candidates: linguistic, cultural, legal and digital checks |
 | `references/validation-testing.md` | Planning consumer tests and the final decision |
 | `references/architecture-and-renaming.md` | Product lines, tiers, sub-brands, flavours, or renaming an existing brand |
+| `references/worked-example.md` | Before presenting, to check the depth and length of your answer against a finished one |
 | `assets/naming-brief.md` | Template for the brief (step 1) |
-| `scripts/phonetic_profile.py` | Profiling the sound of any list of names (step 5) |
+| `scripts/phonetic_profile.py` | Profiling the sound of a list of names: `--table` for the long list, full output for the finalists (step 5) |
 
 ## Step 0: Identify the job
 
@@ -40,8 +45,18 @@ Work out which of these the person needs, because each takes a different path:
 - **Line, tier, flavour or feature names.** These sit inside an existing brand. Read
   `architecture-and-renaming.md` and use a naming *system*, not one-off names.
 - **Evaluate names they already have.** Skip to steps 4 to 6 and treat their names as the
-  candidate pool. Still offer a few challengers made with the same strategy. A good comparison
-  needs alternatives.
+  candidate pool.
+  - Check their names for collisions before anything else, and check them harder than you would
+    check your own. A name already in use in the category settles the question before any
+    scoring does, and it is the first thing the person needs to hear.
+  - Answer the question they asked: the verdict in a line or two, then a few lines per name
+    (what works, the main risk, what you found). Keep the full step 6 entry for when they ask
+    for a full write-up.
+  - Still offer two or three challengers made with the same strategy, briefly. A good comparison
+    needs alternatives. A light pass is enough here: about 20 candidates, screened the same way.
+    Save the full funnel for when they ask for a new shortlist.
+  - If the names are for a rename, add a line on carrying existing users across (see
+    `architecture-and-renaming.md`).
 - **A specific small number ("suggest three names", "give me a name").** Follow the short-ask path
   below. Show exactly the number they asked for, but do the full funnel behind the scenes.
 - **Quick ideas or brainstorm, with no number given.** Run a light version: a short brief from what
@@ -61,11 +76,16 @@ about.
    assumption, not a question.
 2. **Set the strategy in your head.** Choose the target attributes, the sound recipe, the position
    on the naming spectrum, and fit-or-break with category conventions (step 2).
-3. **Generate at least 40 candidates internally**, across at least 6 routes, avoiding the
-   anti-cliché list (step 3). Don't show this list.
-4. **Screen, profile and score** the candidates (steps 4 and 5). That means knockout checks,
-   `scripts/phonetic_profile.py` on the best 10 to 15, and the scorecard. If web search is
-   available, run a quick collision search for the finalists.
+3. **Write the long list down before you judge it.** Put at least 40 candidates, across at least
+   6 routes, in a working file with one name per line (for example `names.txt`), avoiding the
+   anti-cliché list (step 3). The list has to exist somewhere outside your head. A list you only
+   imagine shrinks to the first few ideas, and those are the obvious ones. If you can't write
+   files, write the list out in your reasoning before you answer. Don't paste it into the reply.
+4. **Screen, profile and score** the candidates (steps 4 and 5). Run
+   `python3 scripts/phonetic_profile.py --file names.txt --table` for a one-line sound summary
+   of every candidate, apply the knockout checks, then score the best 8 to 12 with the
+   scorecard. If web search is available, run a collision search for the finalists and swap out
+   any that collide.
 5. **Choose the top N, and make them different from each other.** Draw them from different routes
    or territories, for example one suggestive, one evocative and one coined. That way the person
    gets real choices rather than three variations of one idea. Different options also show what
@@ -140,7 +160,7 @@ towards whatever sounds nice to the model. The strategy has five parts:
 | Big, rich, strong, heavy, premium-solid | Back vowels; voiced stops (b, d, g) | Lots of "i" or "ee" |
 | Fast, precise, light, techy, sharp, fresh | Front vowels (i, ee, e); voiceless stops (k, t, p); z, x | Heavy "oo" or "o" sounds |
 | Smooth, flowing, effortless | The sounds f, v, s, l | Hard stop clusters |
-| Feminine-coded, hedonic, playful | More syllables; ending in a vowel; front vowels; stress on a later syllable | — |
+| Feminine-coded, warm, hedonic, playful | More syllables; ending in a vowel; front vowels; stress on a later syllable | — |
 | Fun, catchy, sociable | Repeated sounds, rhyme, alliteration (Kit Kat, PayPal) | — |
 
 Present the strategy in a few lines and get a nod, or at least give the person a chance to object,
@@ -160,8 +180,9 @@ Read `references/generation-techniques.md`.
   from one in the same or a related category. It will be legally blocked, and it can mislead
   consumers.
 
-Show the long list compactly, grouped by route or territory. Long tables of raw candidates aren't
-useful to the person. The shortlist is where the detail goes.
+Keep the long list in a working file, one name per line, so that step 5 can profile all of it in
+one command. Show it to the person compactly, grouped by route or territory. Long tables of raw
+candidates aren't useful to them. The shortlist is where the detail goes.
 
 ## Step 4: Screen (knockouts)
 
@@ -178,6 +199,9 @@ Cut hard. Ten names that survive are worth more than a hundred that don't.
 
 **Be honest about what was checked.** If you have web search or browsing, run preliminary searches:
 the trademark registries named in `screening.md`, the web, and app stores. Report what you found.
+When the exact domain is registered, open it and see who is there. "Taken" is only a fact about a
+domain, but a live business on it in the same category is a conflict, and it is the cheapest one
+to find. For an app, search the app stores of the launch country too.
 Without those tools, label each check as "not verified" and tell the person exactly how to run it.
 Never state that a name is "available", "trademark-free" or "safe" unless you checked. Even then,
 call it a preliminary screen and recommend a trademark attorney's clearance search before money is
@@ -188,8 +212,8 @@ spent. A confident wrong "it's clear" is the most expensive mistake this skill c
 Run the phonetic profiler on the survivors:
 
 ```bash
-python3 scripts/phonetic_profile.py "Name One" "Name Two" "Name Three"
-# or: python3 scripts/phonetic_profile.py --file names.txt --json
+python3 scripts/phonetic_profile.py --file names.txt --table   # one line per name: long lists
+python3 scripts/phonetic_profile.py "Name One" "Name Two"      # full profile: finalists
 ```
 
 It reports:
@@ -197,33 +221,53 @@ It reports:
 - **Bouba/kiki sharpness:** a score from -1 (round) to +1 (sharp)
 - **Size from the vowels**
 - **In-out direction** of the consonants
-- **Syllables and stress**
+- **Syllables**, as a range when the spelling could be read two ways (Nike: 1-2)
 - **Repetition:** alliteration and rhyme
 - **Letter shapes**
-- **Pronunciation ambiguity flags**
-- **Hidden words to check**
+- **Pronunciation and spelling flags** for the radio test
+- **Hidden words** in the run-together form
 
-It works from spelling, not from a dictionary of pronunciations. Treat it as a structured second
-opinion, and override it when a name's actual pronunciation differs.
+**Know what the profiler can't do.** It reads spelling the English way. You know how a name is
+actually said, and it doesn't, so where the two disagree, you are right. In particular:
+
+- **The scores are rough.** The weights are hand-set, not measured. Treat a gap under about 0.3
+  as no difference, and give little weight to anything marked "weak signal" (short names).
+- **Hidden words come in two tiers.** "CHECK" means the word appears when the name is run
+  together, is a whole word, or is a long word inside another: look at each one. "Low priority"
+  means a short word inside an ordinary word, which is usually harmless.
+- **The hidden-word list is English plus a few famous traps in other languages.** A clean result
+  says nothing about the launch languages. Check those yourself (step 4).
+
+If you can't run scripts, judge the sound by ear with the table in step 2, and say that the
+profiler wasn't run.
 
 Then score each survivor from 1 to 5 on this scorecard. Adjust the weights to the brief and say so.
 
 | Criterion | Default weight | What 5 looks like |
 |---|---|---|
 | Strategic fit | 20% | Evokes the ranked target attributes and supports the positioning |
-| Sound–meaning fit | 15% | The profiler's results line up with the target feel |
+| Sound–meaning fit | 15% | Said aloud, its sounds match the target feel in the step 2 table. The profiler is one input to this judgement, not the judge |
 | Distinctiveness | 15% | Stands out in the category's naming landscape and isn't confusable with competitors |
 | Fluency and memorability | 15% | Passes the radio test, 1 to 3 syllables (or easily shortened), concrete or picturable |
-| Protectability | 15% | Coined, arbitrary or suggestive, with no close conflicts found |
+| Protectability | 15% | Coined, arbitrary or suggestive, and a search you ran found no close conflicts |
 | Stretch and longevity | 10% | Survives new products, new markets and passing trends |
-| Global safety | 10% | No bad meanings in the target languages and transliterates cleanly |
+| Global safety | 10% | No bad meanings found in the target languages, and it transliterates cleanly |
+
+Two rules keep the scores honest:
+
+- **Score only what you checked.** Protectability and Global safety depend on searches and on
+  people who speak the language. If the check wasn't run, give that criterion at most 3 and mark
+  the total as provisional, for example `3.9/5 (provisional: trademark not searched)`. A name
+  nobody checked shouldn't outrank a name that was checked just because a guess was generous.
+- **Use the scores to sort, not to prove.** They are your judgement on a five-point scale. Treat
+  totals within about 0.3 of each other as a tie, and break the tie on strategy.
 
 ## Step 6: Present the shortlist
 
 Present 5 to 8 finalists, ranked. For each one use this structure:
 
 ```
-### 1. <Name>  /pronunciation/  — total score X.X/5
+### 1. <Name>  /pronunciation/  — total score X.X/5  (add "provisional: <what wasn't checked>" if so)
 Route: <construction route> · Spectrum: <descriptive/suggestive/arbitrary/coined>
 Why it works: <2–4 sentences tying sound + meaning + strategy together; cite the mechanism,
   e.g. "back vowels signal richness (Yorkston & Menon's Frosh vs Frish)">

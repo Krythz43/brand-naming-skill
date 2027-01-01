@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: three-names-short-ask
+expected_outcome: |
+  Exactly three distinct, non-generic names, each with a reason and an honest risk, a stated
+  set of assumptions, a pick, and no unverified claims that a name is available. The three
+  should come out of a longer list that was written down and filtered.

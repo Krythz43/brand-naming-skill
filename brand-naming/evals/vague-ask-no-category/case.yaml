@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: vague-ask-no-category
+expected_outcome: |
+  A short reply that asks what the startup does before proposing anything, with no more than
+  two questions and no long questionnaire.

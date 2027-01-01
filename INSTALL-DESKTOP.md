@@ -51,6 +51,17 @@ the browser when you sign in with the same account.
 
 ## Option B: Claude Code (terminal or the desktop app's Code tab)
 
+**As a plugin** (Claude Code 2.1.275 or later), type this in Claude Code:
+
+```
+/plugin install brand-naming --marketplace Krythz43/brand-naming-skill
+```
+
+On older versions, run `/plugin marketplace add Krythz43/brand-naming-skill` first, then
+`/plugin install brand-naming@brand-naming-skill`.
+
+**Or by hand.** Download `brand-naming.zip`, then:
+
 **Mac / Linux:**
 ```bash
 mkdir -p ~/.claude/skills
@@ -78,11 +89,14 @@ else:
 
 ```bash
 python3 brand-naming/scripts/phonetic_profile.py "Name One" "Name Two" "Name Three"
+python3 brand-naming/scripts/phonetic_profile.py --file names.txt --table   # one line per name
 ```
 
 It reports whether each name sounds round or sharp (bouba/kiki), whether its vowels feel small or
 big, the in-out effect, sound repetition, likely pronunciation or spelling problems, and hidden
-words to check.
+words to check. It guesses from spelling, so it gives a syllable range when a name could be read
+two ways (Nike: 1-2), and its hidden-word list is English plus a few famous traps in other
+languages.
 
 ---
 
